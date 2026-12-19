@@ -6,6 +6,7 @@ import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import { extname } from "node:path";
 
 const POSTS = [
+  { slug: "nueve-canales-animados-en-numeros" },
   { slug: "tu-agente-trabaja-a-su-hora" },
   { slug: "dale-correo-propio-a-tu-agente" },
   { slug: "mcp-para-quien-no-programa" },
